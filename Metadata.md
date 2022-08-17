@@ -9,13 +9,15 @@ Airtable does offer a [Metadata API](https://airtable.com/api/meta); however, th
 
 Other options that were explored / might work:
 
-- Infer (guess) the type using the first N rows of data
+- Infer (guess) the type using the first `N` rows of data
 - Scrape the API docs page, which offers a data structure with this information
   - https://github.com/aivantg/airtable-schema-generator
   - https://github.com/real-ashwin/airtable-schema-chrome-extension
   - https://github.com/cape-io/airtable-schema
     - https://github.com/qumaujean/airtable-schema-generator
   - https://github.com/noamross/archive-airtable
+  - OpenAPI / Swagger
+    - https://github.com/briankinney/airtable-swagger
 - Scrape a "shared" page
    - https://github.com/banditelol/blog/blob/master/content/blog/scraping-airtable-pt2/index.md
    - https://github.com/banditelol/airscraper
@@ -23,5 +25,7 @@ Other options that were explored / might work:
    - https://github.com/apibrac/get-airtable-schema
 - Using the Web Client API
    - With Cookies: https://github.com/xavivaldes/airtable-schema
+- Blocks
+   - https://github.com/TheF1rstPancake/AirtableOpenAPICustomBlock
 - Snoop with errors [sort / filter]
    - This doesn't seem to work
