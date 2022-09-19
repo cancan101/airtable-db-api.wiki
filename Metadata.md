@@ -18,6 +18,7 @@ Other options that were explored / might work:
   - https://github.com/noamross/archive-airtable
   - OpenAPI / Swagger
     - https://github.com/briankinney/airtable-swagger
+    - https://github.com/flyweightcloud/airtable2swagger
 - Scrape a "shared" page
    - https://github.com/banditelol/blog/blob/master/content/blog/scraping-airtable-pt2/index.md
    - https://github.com/banditelol/airscraper
